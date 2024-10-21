@@ -1,6 +1,16 @@
 ## Scripte 
 
-![image](https://github.com/user-attachments/assets/45b0bb80-7c5f-4178-8b19-915b6b40033a)
+```python
+# config.py
+
+# Pfad zur DuckDB-Datenbankdatei
+DUCKDB_PATH = 'C:/data/tankerkoenig01/my_duckdb_instance.duckdb'
+
+# Weitere Optionen oder Einstellungen für die DuckDB-Instanz (optional)
+DUCKDB_SETTINGS = {
+    'enable_http': True,  # Beispiel für eine mögliche Einstellung
+    'cache_size': 1024    # Beispiel für den Cache in MB
+}
 
 
 ## Programmierframeworks & Sprachen 
