@@ -1,5 +1,9 @@
 ## Scripte 
 
+# Konfigurationsdatei für DuckDB
+
+In dieser Datei werden der Pfad zur DuckDB-Datenbank und zusätzliche Optionen festgelegt.
+
 ```python
 # config.py
 
@@ -11,7 +15,6 @@ DUCKDB_SETTINGS = {
     'enable_http': True,  # Beispiel für eine mögliche Einstellung
     'cache_size': 1024    # Beispiel für den Cache in MB
 }
-
 
 ## Programmierframeworks & Sprachen 
 
