@@ -1,5 +1,12 @@
 ##  Additional Attributes
 
+Diese Additional Attributs sind erstmal kein Bestandteil der Daten von Tankerkönig 
+können aber daraus extrahiert bzw. erstellt werden.
+Einige  Gründe sind hier zu nennen: 
+
+* unsaubere Grunddatenbasis  beispielsweise Gross/Kleinschreibung , uneindeutige Schreibweisen, 
+* bessere Auswahl und Analysen, Vergleichbarkeit, gezielte Suchen 
+
 ### Objektart:
 
 * 10 = Strassentankstelle
