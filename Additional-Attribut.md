@@ -7,6 +7,15 @@ Einige  Gründe sind hier zu nennen:
 * unsaubere Grunddatenbasis  beispielsweise Gross/Kleinschreibung , uneindeutige Schreibweisen, 
 * bessere Auswahl und Analysen, Vergleichbarkeit, gezielte Suchen 
 
+## Branding
+
+Das Branding wird aus der Spalte Brand extrahiert 
+als Beispiel Tankstelle Meier Aral , tankstelle Aral, Aral Tankstelle , ARAL etc. 
+dies führt natürlich zu uneindeutigen Ergebnissen in Suchen. 
+Wenn ich eine Eindeutige Schreibweise nutze sind Analysen und Auswertungen einfacher 
+
+
+
 ### Objektart:
 
 * 10 = Strassentankstelle
