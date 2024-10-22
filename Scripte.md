@@ -1,6 +1,6 @@
 ## Scripte 
 
-Dieser Markdown-Code sorgt dafür, dass der Text über und unter dem Script normal angezeigt wird, während der Code in einem grau hinterlegten Block erscheint. 
+Dieser Markdown-Code sorgt dafür, dass der Text über und unter dem Script normal angezeigt wird, während der Code in einem grau hinterlegten Block erscheint. Es müssen am Anfang ```irgendetwas hinterlegt sein und am Ende ``` 
 
 ---
 
