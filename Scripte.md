@@ -33,6 +33,18 @@ con.execute("""
     (FORMAT PARQUET);
 """)
 ```
+
+2. Datenabfrage (Beispiel für Preisänderungen)
+
+```sql
+Code kopieren
+-- Abfrage der letzten 10 Preisänderungen
+SELECT date, station_uuid, diesel, e5, e10
+FROM 'C:/data/tankerkoenig01/fuel_prices.parquet'
+ORDER BY date DESC
+LIMIT 10;
+
+```
 ---
 
 
