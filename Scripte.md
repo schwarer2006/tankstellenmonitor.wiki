@@ -22,10 +22,18 @@ DUCKDB_SETTINGS = {
     'enable_http': True,  # Beispiel für eine mögliche Einstellung
     'cache_size': 1024    # Beispiel für den Cache in MB
 }
+---
 
 
 ## Programmierframeworks & Sprachen 
 
+
+---
+
 ## Datenbank Engine 
 
+----
+
 ## Datenformate 
+
+----
