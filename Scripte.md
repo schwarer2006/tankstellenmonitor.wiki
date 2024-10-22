@@ -17,7 +17,22 @@ DUCKDB_SETTINGS = {
 }
 
 ```
+* 1. Datenimport in DuckDB (CSV zu Parquet konvertieren)
 
+```python
+
+import duckdb
+
+# Verbindung zur DuckDB-Datenbank herstellen
+con = duckdb.connect('C:/data/tankerkoenig01/my_duckdb_instance.duckdb')
+
+# CSV-Datei laden und in eine Parquet-Datei konvertieren
+con.execute("""
+    COPY (SELECT * FROM 'C:/data/tankerkoenig01/fuel_prices.csv') 
+    TO 'C:/data/tankerkoenig01/fuel_prices.parquet' 
+    (FORMAT PARQUET);
+""")
+```
 ---
 
 
