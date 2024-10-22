@@ -2,8 +2,6 @@
 
 Dieser Markdown-Code sorgt dafür, dass der Text über und unter dem Script normal angezeigt wird, während der Code in einem grau hinterlegten Block erscheint. 
 
-Das Ergebnis sieht in etwa so aus:
-
 ---
 
 **Konfigurationsdatei für DuckDB**
