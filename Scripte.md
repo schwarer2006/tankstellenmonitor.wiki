@@ -15,6 +15,9 @@ DUCKDB_SETTINGS = {
     'enable_http': True,  # Beispiel für eine mögliche Einstellung
     'cache_size': 1024    # Beispiel für den Cache in MB
 }
+RAW_FOLDER = "raw"   
+WORK_FOLDER = "work"
+ARCHIVE_FOLDER = "archiv"
 
 
 ```
@@ -33,9 +36,6 @@ con.execute("""
     TO 'C:/data/tankerkoenig01/fuel_prices.parquet' 
     (FORMAT PARQUET);
 """)
-RAW_FOLDER = "raw"   
-WORK_FOLDER = "work"
-ARCHIVE_FOLDER = "archiv"
 
 ```
 
