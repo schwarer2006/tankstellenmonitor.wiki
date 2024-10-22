@@ -17,7 +17,7 @@ DUCKDB_SETTINGS = {
 }
 
 ```
-* 1. Datenimport in DuckDB (CSV zu Parquet konvertieren)
+_ 1. Datenimport in DuckDB (CSV zu Parquet konvertieren)_
 
 ```python
 
@@ -34,10 +34,10 @@ con.execute("""
 """)
 ```
 
-2. Datenabfrage (Beispiel für Preisänderungen)
+_2. Datenabfrage (Beispiel für Preisänderungen)_
 
 ```sql
-Code kopieren
+
 -- Abfrage der letzten 10 Preisänderungen
 SELECT date, station_uuid, diesel, e5, e10
 FROM 'C:/data/tankerkoenig01/fuel_prices.parquet'
