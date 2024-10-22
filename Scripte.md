@@ -16,6 +16,7 @@ DUCKDB_SETTINGS = {
     'cache_size': 1024    # Beispiel für den Cache in MB
 }
 
+
 ```
 _ 1. Datenimport in DuckDB (CSV zu Parquet konvertieren)_
 
@@ -32,6 +33,10 @@ con.execute("""
     TO 'C:/data/tankerkoenig01/fuel_prices.parquet' 
     (FORMAT PARQUET);
 """)
+RAW_FOLDER = "raw"   
+WORK_FOLDER = "work"
+ARCHIVE_FOLDER = "archiv"
+
 ```
 
 _2. Datenabfrage (Beispiel für Preisänderungen)_
